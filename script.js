@@ -1,7 +1,7 @@
 // Abre WhatsApp com mensagem pronta
 document.getElementById('btn-whatsapp').addEventListener('click', function() {
   const telefone = "5511987654321";
-  const mensagem = "Oi! Vim pelo site da Eletrônica Tabajara. Gostaria de um orçamento / informação sobre:";
+  const mensagem = "Oi! Vim pelo site da Tabajara e quero comprar uma Asia Towner";
   
   const url = `https://wa.me/${telefone}?text=${encodeURIComponent(mensagem)}`;
   window.open(url, '_blank');
